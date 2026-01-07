@@ -1,0 +1,434 @@
+[
+  {
+    "id": "severe-bleeding",
+    "title": "Severe Bleeding",
+    "category": "Bleeding",
+    "isLifeThreatening": true,
+    "icon": "water",
+    "steps": [
+      "Ensure your safety and wear gloves if available",
+      "Have the person lie down and elevate the injured area above heart level if possible",
+      "Remove any visible debris or dirt, but do NOT remove embedded objects",
+      "Apply firm, direct pressure to the wound using a clean cloth or sterile gauze",
+      "Maintain pressure for at least 10-15 minutes without checking if bleeding has stopped",
+      "If blood soaks through, add more cloth on top without removing the original",
+      "Once bleeding slows, secure the dressing with a bandage",
+      "Call emergency services immediately if bleeding is severe",
+      "Monitor for shock: pale skin, rapid pulse, confusion, weakness",
+      "Keep the person warm and calm until help arrives"
+    ],
+    "dos": [
+      "Apply firm, continuous pressure",
+      "Elevate the injured area above the heart",
+      "Use clean materials for dressing",
+      "Call emergency services for severe bleeding",
+      "Monitor vital signs and watch for shock"
+    ],
+    "donts": [
+      "Remove embedded objects from the wound",
+      "Remove the first layer of dressing once applied",
+      "Use a tourniquet unless trained and as a last resort",
+      "Give the person anything to eat or drink",
+      "Move the person unnecessarily"
+    ]
+  },
+  {
+    "id": "burns",
+    "title": "Burns",
+    "category": "Burns",
+    "isLifeThreatening": true,
+    "icon": "flame",
+    "steps": [
+      "Remove the person from the heat source immediately",
+      "For chemical burns, brush off dry chemicals before rinsing",
+      "Cool the burn with cool (not ice-cold) running water for 10-20 minutes",
+      "Remove jewelry, belts, and tight clothing before swelling begins",
+      "Cover the burn with a loose, sterile, non-stick bandage or clean cloth",
+      "Do NOT apply ice, butter, ointments, or creams",
+      "For severe burns (deep, large, or on face/hands/feet/joints), call emergency services",
+      "Give over-the-counter pain medication if needed and conscious",
+      "Elevate the burned area if possible",
+      "Monitor for shock and keep the person warm"
+    ],
+    "dos": [
+      "Cool with running water for 10-20 minutes",
+      "Remove tight items before swelling",
+      "Cover with sterile, non-stick dressing",
+      "Seek medical help for severe burns",
+      "Keep the person warm and calm"
+    ],
+    "donts": [
+      "Apply ice directly to the burn",
+      "Use butter, oil, ointments, or home remedies",
+      "Break blisters",
+      "Remove clothing stuck to the burn",
+      "Touch the burn with dirty hands"
+    ]
+  },
+  {
+    "id": "choking",
+    "title": "Choking",
+    "category": "Breathing",
+    "isLifeThreatening": true,
+    "icon": "alert-circle",
+    "hasDiagram": true,
+    "steps": [
+      "Ask \"Are you choking?\" If they can't speak, cough, or breathe, act immediately",
+      "Call emergency services or have someone else call",
+      "For conscious adult: Stand behind them and wrap arms around their waist",
+      "Make a fist with one hand, place it just above the navel",
+      "Grasp the fist with your other hand",
+      "Give quick, upward thrusts into the abdomen (Heimlich maneuver)",
+      "Repeat until the object is dislodged or person becomes unconscious",
+      "If person becomes unconscious, lower them to the ground and begin CPR",
+      "For infants: Use back blows and chest thrusts, not abdominal thrusts",
+      "Continue until object is cleared or emergency help arrives"
+    ],
+    "dos": [
+      "Act quickly if person cannot breathe or speak",
+      "Perform abdominal thrusts correctly",
+      "Call emergency services immediately",
+      "Start CPR if person becomes unconscious",
+      "Modify technique for infants and pregnant women"
+    ],
+    "donts": [
+      "Slap the back of someone who can still cough or speak",
+      "Perform abdominal thrusts on infants",
+      "Give up if first attempts don't work",
+      "Try to remove object with fingers blindly",
+      "Leave the person alone"
+    ]
+  },
+  {
+    "id": "fractures",
+    "title": "Fractures (Broken Bones)",
+    "category": "Bones & Joints",
+    "isLifeThreatening": false,
+    "icon": "body",
+    "steps": [
+      "Do not move the person unless they are in immediate danger",
+      "Call emergency services for severe fractures or if spinal injury is suspected",
+      "Check for circulation: Press on skin beyond the injury, it should turn white then pink",
+      "Immobilize the injured area - do not try to realign the bone",
+      "Apply ice packs wrapped in cloth to reduce swelling (20 minutes on, 20 off)",
+      "For limb fractures, splint above and below the fracture site",
+      "Use padding between the splint and skin",
+      "Elevate the injured area if possible",
+      "Monitor for shock: pale skin, rapid pulse, confusion",
+      "Do not give food or drink in case surgery is needed"
+    ],
+    "dos": [
+      "Immobilize the injured area",
+      "Apply ice to reduce swelling",
+      "Splint in the position found",
+      "Call emergency services for severe injuries",
+      "Watch for changes in circulation"
+    ],
+    "donts": [
+      "Try to realign the bone",
+      "Move the person unnecessarily",
+      "Apply ice directly to skin",
+      "Give anything to eat or drink",
+      "Remove clothing over the injury by force"
+    ]
+  },
+  {
+    "id": "cpr",
+    "title": "CPR (Cardiopulmonary Resuscitation)",
+    "category": "Breathing",
+    "isLifeThreatening": true,
+    "icon": "heart",
+    "hasDiagram": true,
+    "steps": [
+      "Check if the person is responsive: Tap and shout \"Are you OK?\"",
+      "Call emergency services immediately or have someone else call",
+      "Check for breathing: Look for chest movement, listen and feel for breath (max 10 seconds)",
+      "If not breathing, place person flat on their back on a firm surface",
+      "Place the heel of one hand in the center of the chest, between the nipples",
+      "Place your other hand on top and interlock fingers",
+      "Position your shoulders directly over your hands, keep arms straight",
+      "Push hard and fast: compress at least 2 inches (5cm) deep",
+      "Give 30 compressions at a rate of 100-120 per minute (about 2 per second)",
+      "If trained, give 2 rescue breaths after every 30 compressions",
+      "Continue cycles of 30 compressions and 2 breaths until help arrives or person breathes"
+    ],
+    "dos": [
+      "Call emergency services first",
+      "Push hard and fast in the center of the chest",
+      "Compress at least 2 inches deep",
+      "Keep a rate of 100-120 compressions per minute",
+      "Continue until help arrives or person recovers"
+    ],
+    "donts": [
+      "Stop CPR unless the person starts breathing",
+      "Compress over the ribs or stomach",
+      "Bend your elbows during compressions",
+      "Give up too early",
+      "Delay calling emergency services"
+    ]
+  },
+  {
+    "id": "shock",
+    "title": "Shock (Medical Emergency)",
+    "category": "Critical",
+    "isLifeThreatening": true,
+    "icon": "alert-circle",
+    "steps": [
+      "Call emergency services immediately",
+      "Have the person lie down on their back",
+      "Elevate their legs about 12 inches (30cm) unless head, neck, back, or leg injury suspected",
+      "Do not elevate if it causes pain or further injury",
+      "Keep the person warm with blankets or coats",
+      "Loosen tight clothing, belts, and collars",
+      "Do not give anything to eat or drink",
+      "Turn the person on their side if they are vomiting or bleeding from the mouth",
+      "Monitor breathing and pulse continuously",
+      "Begin CPR if person stops breathing or has no pulse"
+    ],
+    "dos": [
+      "Call emergency services immediately",
+      "Keep the person lying down and warm",
+      "Elevate legs if no other injuries",
+      "Monitor breathing and pulse closely",
+      "Stay calm and reassure the person"
+    ],
+    "donts": [
+      "Give food or drink",
+      "Move the person unnecessarily",
+      "Elevate legs if spinal injury is suspected",
+      "Leave the person alone",
+      "Apply direct heat"
+    ]
+  },
+  {
+    "id": "snake-bites",
+    "title": "Snake Bites",
+    "category": "Bites & Stings",
+    "isLifeThreatening": true,
+    "icon": "bug",
+    "steps": [
+      "Move away from the snake to avoid another bite",
+      "Call emergency services immediately - all snake bites should be treated as venomous",
+      "Keep the person calm and still to slow venom spread",
+      "Remove jewelry and tight clothing before swelling begins",
+      "Position the bitten area below heart level if possible",
+      "Wash the bite with soap and water if available",
+      "Cover the bite with a clean, dry dressing",
+      "Mark the edge of swelling with a pen and note the time",
+      "Monitor vital signs: breathing, pulse, consciousness",
+      "Try to remember the snake's appearance for medical team (but do NOT try to catch it)"
+    ],
+    "dos": [
+      "Call emergency services immediately",
+      "Keep the person still and calm",
+      "Remove tight items before swelling",
+      "Position bite below heart level",
+      "Note snake's appearance safely"
+    ],
+    "donts": [
+      "Try to catch or kill the snake",
+      "Apply ice or immerse in water",
+      "Cut the wound or try to suck out venom",
+      "Apply a tourniquet",
+      "Give alcohol, caffeine, or medication"
+    ]
+  },
+  {
+    "id": "allergic-reaction",
+    "title": "Severe Allergic Reaction (Anaphylaxis)",
+    "category": "Allergies",
+    "isLifeThreatening": true,
+    "icon": "medical",
+    "steps": [
+      "Call emergency services immediately if signs of severe reaction",
+      "Check if person has an epinephrine auto-injector (EpiPen)",
+      "If they have an EpiPen and cannot inject themselves, help them use it",
+      "Inject into the outer thigh, even through clothing if necessary",
+      "Have the person lie down with legs elevated (unless vomiting or breathing difficulty)",
+      "If breathing difficulties, allow them to sit up to breathe easier",
+      "Loosen tight clothing",
+      "A second dose may be needed after 5-15 minutes if no improvement",
+      "Begin CPR if person stops breathing",
+      "Stay with the person until emergency help arrives"
+    ],
+    "dos": [
+      "Call emergency services immediately",
+      "Use epinephrine auto-injector if available",
+      "Have person lie down with legs elevated",
+      "Allow sitting if breathing is difficult",
+      "Be prepared to give CPR if needed"
+    ],
+    "donts": [
+      "Wait to see if symptoms improve on their own",
+      "Have the person stand or walk",
+      "Give oral medication if they have breathing difficulties",
+      "Leave the person alone",
+      "Assume one dose of epinephrine is always enough"
+    ]
+  },
+  {
+    "id": "fainting",
+    "title": "Fainting (Loss of Consciousness)",
+    "category": "Critical",
+    "isLifeThreatening": false,
+    "icon": "person",
+    "steps": [
+      "If person feels faint, have them lie down or sit with head between knees",
+      "If person has fainted, check for breathing and pulse",
+      "If not breathing, call emergency services and begin CPR",
+      "If breathing, position person on their back",
+      "Elevate legs about 12 inches (30cm) to restore blood flow to brain",
+      "Loosen tight clothing, especially around neck and waist",
+      "Check for injuries from falling",
+      "Do not give anything to eat or drink until fully conscious",
+      "When person wakes, have them continue lying down for several minutes",
+      "Seek medical attention if: first time fainting, person is over 50, has chest pain, irregular heartbeat, or doesn't regain consciousness within 1 minute"
+    ],
+    "dos": [
+      "Help person lie down if feeling faint",
+      "Check breathing and pulse",
+      "Elevate legs if breathing normally",
+      "Loosen tight clothing",
+      "Seek medical help if concerning symptoms"
+    ],
+    "donts": [
+      "Slap or shake the person",
+      "Give food or drink while unconscious",
+      "Make the person sit up too quickly",
+      "Throw water on their face",
+      "Ignore if person doesn't wake quickly"
+    ]
+  },
+  {
+    "id": "poisoning",
+    "title": "Poisoning",
+    "category": "Poisoning",
+    "isLifeThreatening": true,
+    "icon": "warning",
+    "steps": [
+      "Call emergency services or poison control center immediately",
+      "Try to identify the poison: check containers, pill bottles, or ask the person",
+      "If person is unconscious, not breathing, or having seizures, call emergency services first",
+      "If person is conscious and alert, call poison control for specific instructions",
+      "Do NOT make the person vomit unless specifically told to by poison control",
+      "If poison is on skin or clothing, remove contaminated items and rinse with water",
+      "If poison is in eyes, flush with lukewarm water for 15-20 minutes",
+      "If person has swallowed poison and is conscious, have them rinse mouth with water",
+      "Save the poison container or substance to show medical personnel",
+      "Monitor breathing and be prepared to perform CPR if needed"
+    ],
+    "dos": [
+      "Call emergency services or poison control immediately",
+      "Identify the poison if possible",
+      "Follow specific instructions from poison control",
+      "Save the poison container",
+      "Monitor breathing and consciousness"
+    ],
+    "donts": [
+      "Make the person vomit unless told to by experts",
+      "Give anything by mouth if person is drowsy or unconscious",
+      "Try to neutralize the poison with other substances",
+      "Wait to see if symptoms develop",
+      "Rely on package instructions over poison control advice"
+    ]
+  },
+  {
+    "id": "head-injury",
+    "title": "Head Injury",
+    "category": "Head & Spine",
+    "isLifeThreatening": true,
+    "icon": "skull",
+    "steps": [
+      "Call emergency services for severe head injuries or if person is unconscious",
+      "Keep the person still - do not move unless in immediate danger",
+      "Assume spinal injury until proven otherwise",
+      "If person is unconscious but breathing, maintain their position",
+      "Control any bleeding by applying gentle pressure with clean cloth",
+      "Do NOT apply direct pressure if skull fracture is suspected",
+      "Monitor consciousness level, breathing, and pulse",
+      "Watch for signs of serious injury: confusion, vomiting, seizures, unequal pupils, clear fluid from nose/ears",
+      "If vomiting, carefully roll entire body as one unit to side (protect spine)",
+      "Apply ice pack wrapped in cloth to reduce swelling (not directly on open wound)"
+    ],
+    "dos": [
+      "Call emergency services for severe injuries",
+      "Keep the person still",
+      "Control bleeding with gentle pressure",
+      "Monitor consciousness and vital signs",
+      "Watch for serious symptoms"
+    ],
+    "donts": [
+      "Move the person unless absolutely necessary",
+      "Remove helmet if worn",
+      "Apply direct pressure to skull if fracture suspected",
+      "Give anything to eat or drink",
+      "Leave the person alone"
+    ]
+  },
+  {
+    "id": "drowning",
+    "title": "Drowning / Near-Drowning",
+    "category": "Breathing",
+    "isLifeThreatening": true,
+    "icon": "water",
+    "steps": [
+      "Ensure your own safety first - do not become a second victim",
+      "Get the person out of water if it is safe to do so",
+      "Call emergency services immediately",
+      "Check if person is breathing and has a pulse",
+      "If not breathing, begin CPR immediately (do not waste time trying to remove water from lungs)",
+      "If breathing, place in recovery position (on their side)",
+      "Remove wet clothing and cover with blankets to prevent hypothermia",
+      "Continue to monitor breathing and pulse closely",
+      "Even if person seems fine, they need medical evaluation (delayed complications can occur)",
+      "Stay with the person until emergency help arrives"
+    ],
+    "dos": [
+      "Ensure your own safety first",
+      "Call emergency services immediately",
+      "Start CPR if not breathing",
+      "Prevent hypothermia with blankets",
+      "Ensure medical evaluation even if person seems recovered"
+    ],
+    "donts": [
+      "Put yourself at risk during rescue",
+      "Waste time trying to drain water from lungs",
+      "Assume the person is fine if they are conscious",
+      "Leave the person alone",
+      "Delay CPR if person is not breathing"
+    ]
+  },
+  {
+    "id": "seizures",
+    "title": "Seizures",
+    "category": "Neurological",
+    "isLifeThreatening": false,
+    "icon": "pulse",
+    "steps": [
+      "Stay calm and note the time the seizure started",
+      "Clear the area around the person of hard or sharp objects",
+      "Cushion their head with something soft if possible",
+      "Do NOT restrain the person or try to stop their movements",
+      "Do NOT put anything in their mouth",
+      "Turn the person on their side to keep airway clear if possible",
+      "Loosen tight clothing around neck",
+      "Time the seizure - call emergency services if it lasts longer than 5 minutes",
+      "Stay with the person until fully conscious",
+      "After seizure, speak calmly and reassure them as they may be confused"
+    ],
+    "dos": [
+      "Time the seizure",
+      "Clear area of dangerous objects",
+      "Cushion the head",
+      "Turn person on side if possible",
+      "Stay with them until fully conscious"
+    ],
+    "donts": [
+      "Restrain the person",
+      "Put anything in their mouth",
+      "Give food, water, or medication until fully alert",
+      "Leave the person alone after the seizure",
+      "Assume they are okay immediately after"
+    ]
+  }
+]
